@@ -1,3 +1,10 @@
 # Welcome to the sol wiki!
 
-Here will be the Syntax and standard library 
+## Content:
+
+- [States](States.md)
+- [Substates](Substates.md)
+- [Entry funcitons](Entry-functions.md)
+- [base functions](base-functions.md)
+- [functions](functions.md)
+- [Derivation](Derivation.md)

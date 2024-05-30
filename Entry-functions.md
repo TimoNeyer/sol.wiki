@@ -22,5 +22,11 @@ entry <- myState {
 }
 ...
 ```
-the entry function is not able to take any parameters and will crash the
-compilation otherwhise.
+the entry function is not able to take any parameters and 
+therefore does not require `()`.
+
+
+### Important notes
+
+The entry function is a conditionless loop which will not terminate if it is 
+not explicitly done. 
