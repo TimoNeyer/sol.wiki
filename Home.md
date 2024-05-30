@@ -3,6 +3,7 @@
 ## Content:
 
 - [States](States.md)
+- [Transitions](Transitions.md)
 - [Substates](Substates.md)
 - [Entry funcitons](Entry-functions.md)
 - [base functions](base-functions.md)
