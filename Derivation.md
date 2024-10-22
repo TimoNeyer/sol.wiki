@@ -42,7 +42,7 @@ state First {
 }
 
 state Second : First {
-  entry := Composer.entry;
+  entry := First.entry;
 }
 ```
 

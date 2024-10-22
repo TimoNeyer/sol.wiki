@@ -9,3 +9,6 @@
 - [base functions](base-functions.md)
 - [functions](functions.md)
 - [Derivation](Derivation.md)
+- [Operators](operators.md)
+- [References](references.md)
+- [Typing](typing.md)
