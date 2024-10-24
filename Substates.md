@@ -13,7 +13,7 @@ to call all the functions.
 Either sub place the state in the block in the definition block of the super
 state:
 
-```text
+```sol
 state Main {
   entry {
     // content
@@ -29,7 +29,7 @@ state Main {
 You may also use the double colon notation to define the state to be a sub
 state of the super state:
 
-```text
+```sol
 state Main {
   entry {
     // content
@@ -46,16 +46,13 @@ state Main::Secondary {
 
 The entry function may be reused with the current scope:
 
-```text
+```sol
 state Main {
   entry {
     // content
   }
 }
 state Main::Secondary {
-  entry := Super.entry;
+  entry := Main::entry;
 }
 ```
-
-Important is the semicolon in this line, which is not required with the default
-entry function definition

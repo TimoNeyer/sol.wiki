@@ -12,3 +12,4 @@
 - [Operators](operators.md)
 - [References](references.md)
 - [Typing](typing.md)
+- [Errors](Errors.md)

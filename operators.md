@@ -6,7 +6,7 @@ The `++` Operator works as in other languages like C, where when placed before
 the variable name it gets incremented before usage and if placed afterwards the
 variable gets incremented after usage. The same applies for `--`.
 
-```text
+```sol
 x: int = 0;
 print(x); // 0
 print(x++) // 0
@@ -18,25 +18,25 @@ print(++x) // 2
 
 Catching variables in conditionals is possible by capturing it in `|name|`:
 
-```text
+```sol
 if (function()) |value| {
   print(value);
 } else |err| {
-  eprint(err);
+  errprint(err);
 }
 ```
 
 The same is possible in loops:
 
-```text
+```sol
 while (function()) |value| {
   print(value);
 } else |err| {
-  eprint(err);
+  errprint(err);
 }
 ```
 
-```text
+```sol
 for (array) |value| {
   print(value)
 }
@@ -48,7 +48,7 @@ for (0..128) |i| {
 
 This also applies for applied ranges in switch statements:
 
-```text
+```sol
 let x: u8;
 switch(x) {
   case (20..128) |char: chr| {
@@ -65,7 +65,7 @@ switch(x) {
 If a statement is prepended with a `?` it will be ignored in compilation without
 debugging.
 
-```text
+```sol
 let x: int = myfunction();
 ?print(x);
 ```

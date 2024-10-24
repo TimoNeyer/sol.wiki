@@ -18,6 +18,7 @@
 |i64|64|64 signed bits|
 |int|64|same as i64|
 |f64|64|64 bit IEEE754 floating point|
+|float|64| same as f64|
 |u128|128|128 unsigned bits|
 |i128|128|128 signed bits|
 |usize|sizeof pointer|unsigned integer the size of the biggest platform pointer|

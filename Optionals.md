@@ -8,7 +8,7 @@ To assert a variable has indeed value, we can use the following:
 
 ### if statement
 
-```text
+```sol
 let x: ?u8 = 0;
 if (x) |value| {
   // do something
@@ -22,7 +22,7 @@ necessary due to it being a Union.
 
 ### forced unwrapping
 
-```text
+```sol
 let x: ?u8 = 0;
 let y: u8 = x.?;
 ```
@@ -31,7 +31,7 @@ note that this would panic if x was indeed null.
 
 ### inline with alternative
 
-```text
+```sol
 let x: ?u8 = 0;
 let y: u8 = x else 1; 
 ```

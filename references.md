@@ -2,12 +2,23 @@
 
 Allow low level access and ADTs
 
-## new
+## `&` Operator
 
-sol uses the `new [type]` keyword to get a heap allocated reference to the given type.
+You can get the reference of a variable, use `&`:
 
-## Garbage collection
+```sol
+let x: u8 = 69;
+const addr: *u8 = &x;
+```
 
-When switching the state, a left behind references is deallocated recursively,
-so that if a reference references another reference (e.g. linked list), the 
-tail of ths will also be freed.
+## `*` Operator
+
+To dereference a reference, use the `*` Operator:
+
+```sol
+assert(x == *addr);
+```
+
+## Precedence
+
+The Reference Operators always have the highest precedence.

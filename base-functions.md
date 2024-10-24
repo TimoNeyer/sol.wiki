@@ -11,12 +11,12 @@ of different types with this function. This function is thread safe.
 
 ## println
 
-`println(str fmt, *args)` can be used to write a single line as string to
-stdout. The Arguments are `str fmt` and an unlimited number of other arguments
+`println(fmt: String, *args)` can be used to write a single line as string to
+stdout. The Arguments are `fmt` (needs to be specified at compile time) and an unlimited number of other arguments
 with an arbitrary type (requires the definition of the print function of the
 type). Example:
 
-```code
+```sol
 str world = "world";
 println("hello {}", world);
 // or
@@ -31,14 +31,6 @@ use a different layout, which may be done using variables.
 ## errprint
 
 Same as print but to stderr.
-
-## return
-
-Return from a function. As functions can't have return values, there may be
-nothing else other than a semicolon after a return statement. This may be
-implicit.
-
-`return` or `return;`
 
 ## assert
 

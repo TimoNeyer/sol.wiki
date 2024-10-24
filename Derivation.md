@@ -14,7 +14,7 @@ basically inheritance found in OOP.
 Making a state derive the attributes and functions of another state you may
 use a colon:
 
-```
+```sol
 state First {
   int counter;
   entry {
@@ -33,7 +33,7 @@ In this case the state `Second` derive the variable `counter` from `First`.
 The `entry` function can not be inherited directly. To still do this, you may
 use `entry = Composer.entry`:
 
-```
+```sol
 state First {
   int counter;
   entry {
@@ -42,7 +42,7 @@ state First {
 }
 
 state Second : First {
-  entry := First.entry;
+  entry = First::entry;
 }
 ```
 

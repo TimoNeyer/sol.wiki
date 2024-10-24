@@ -6,15 +6,15 @@ Use with great care, it is not what you think
 
 Define functions as follows:
 
-```text
+```sol
 [pub|extern|export] fn [(identifier: pointer to instance of type to operate on)] [alphanumeric identifier] (*args){ 
   // content
 }
 
-```text
+```sol
 Example:
 
-```text
+```sol
 fn hello_world() {
   print("hello world");
   return;
@@ -34,11 +34,11 @@ necessity and optional.
 
 Per standard the function parameter are implicitly constants. This allows the
 compiler to use a reference if necessary. Therefore to mutate a variable needs to
-either be marked with `var` to explicitly have a copy of the original data.
+either be marked with `mut` to explicitly have a copy of the original data.
 To operate on the original data, you need to use pointers.
 
-```text
-pub fn mutate(x: var int) void {
+```sol
+pub fn mutate(x: mut int) void {
   x += 2;
   print(x);
 }
@@ -60,7 +60,7 @@ An argument is not necessary if there is a default value provided. Therefore, on
 can overwrite this default or use it to make code more clean and abstract e.g.
 edge-case handling from every-day use.
 
-```text
+```sol
 pub fn print_hello_world(hello: str|String = "Hello", world: str|String = "World) void {
   println("{} {}", hello, world);
   return;
@@ -69,7 +69,7 @@ pub fn print_hello_world(hello: str|String = "Hello", world: str|String = "World
 
 Can be called in multiple ways:
 
-```text
+```sol
 print_hello_world(); // hello world
 print_hello_world(hello="Hallo"); // Hallo world
 print_hello_world(hello="Hallo", world="Welt"); // Hallo Welt
